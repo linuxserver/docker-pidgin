@@ -364,6 +364,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **05.12.26:** - Rebase to Alpine 3.25.
 * **10.06.26:** - Rebase to Alpine 3.24.
 * **07.05.26:** - Remove Skype plugin.
 * **04.04.26:** - Make Wayland default disable with PIXELFLUX_WAYLAND=false.
