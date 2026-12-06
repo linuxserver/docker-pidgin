@@ -128,6 +128,7 @@ init_diagram: |
   "pidgin:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "05.12.26:", desc: "Rebase to Alpine 3.25."}
   - {date: "10.06.26:", desc: "Rebase to Alpine 3.24."}
   - {date: "07.05.26:", desc: "Remove Skype plugin."}
   - {date: "04.04.26:", desc: "Make Wayland default disable with PIXELFLUX_WAYLAND=false."}
